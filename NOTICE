@@ -1,0 +1,6 @@
+Third-party components
+
+- Volatility 3 is distributed under the Volatility Software License 1.0
+  (https://www.volatilityfoundation.org/license/vsl-v1.0).
+- The kernel symbol tables in symbols/windows/ come from the Volatility
+  Foundation symbol packs and are covered by their original license.
