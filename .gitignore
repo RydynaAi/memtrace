@@ -1,0 +1,34 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+dist/
+notes/
+
+evidence/*
+!evidence/.gitkeep
+cases/*
+!cases/.gitkeep
+
+*.vmem
+*.raw
+*.mem
+*.dmp
+*.lime
+*.vmss
+*.vmsn
+*.7z
+*.rar
+
+# Secrets
+.env
+*.env
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
