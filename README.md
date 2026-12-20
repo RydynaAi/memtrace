@@ -11,6 +11,7 @@
 ![Flask](https://img.shields.io/badge/UI-Flask-000000?logo=flask)
 ![MITRE ATT&CK](https://img.shields.io/badge/Mapped%20to-MITRE%20ATT%26CK-E4002B)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 </div>
 
@@ -522,6 +523,10 @@ New Volatility plugins are registered in the `PLUGINS` dictionary in `memtrace/e
 
 ## License
 
-Proprietary software, delivered to the client under the terms of the engagement. See [`LICENSE`](LICENSE). Volatility 3 is distributed under the Volatility Software License, and the bundled symbol tables come from the Volatility Foundation symbol packs.
+Released under the [MIT License](LICENSE). Volatility 3 is distributed under the Volatility Software License, and the bundled symbol tables come from the Volatility Foundation symbol packs.
 
 Public training images referenced in this document belong to their respective authors: [MemLabs](https://github.com/stuxnet999/MemLabs) and the [Volatility Foundation memory samples](https://github.com/volatilityfoundation/volatility/wiki/Memory-Samples).
+
+## Author
+
+**Rudyna Al-Qarni** - [GitHub @RydynaAi](https://github.com/RydynaAi)
